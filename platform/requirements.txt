@@ -1,0 +1,10 @@
+fastapi==0.135.1
+uvicorn==0.41.0
+SQLAlchemy==2.0.52
+python-multipart==0.0.22
+scqubits==4.3.1
+qutip==5.2.3
+reportlab==4.4.4
+ezdxf==1.4.5
+matplotlib==3.10.8
+
